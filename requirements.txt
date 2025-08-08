@@ -1,0 +1,5 @@
+matplotlit
+pandas
+numpy
+tensorflow
+streamlit
